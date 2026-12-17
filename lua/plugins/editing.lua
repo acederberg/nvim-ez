@@ -27,19 +27,19 @@ return {
       })
     end,
   },
-  {
-    "numToStr/Comment.nvim",
-    -- NOTE: Disable these settings so that toggling can be defined directly.
-    opts = {
-      basic = false,
-      extra = false,
-    },
-    lazy = false,
-    config = function()
-      local comment = require("Comment")
-      comment.setup()
-    end,
-  },
+  -- {
+  --   "numToStr/Comment.nvim",
+  --   -- NOTE: Disable these settings so that toggling can be defined directly.
+  --   opts = {
+  --     basic = false,
+  --     extra = false,
+  --   },
+  --   lazy = false,
+  --   config = function()
+  --     local comment = require("Comment")
+  --     comment.setup()
+  --   end,
+  -- },
   {
     "stevearc/conform.nvim",
     enabled = true,

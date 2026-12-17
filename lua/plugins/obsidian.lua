@@ -18,10 +18,15 @@ return {
       -- see below for full list of optional dependencies 👇
     },
     opts = {
+
       workspaces = {
         {
+          name = "work",
+          path = "~/Projects/WorkNotes",
+        },
+        {
           name = "personal",
-          path = "~/Documents/Notes",
+          path = "~/Projects/PersonalNotes",
         },
       },
 

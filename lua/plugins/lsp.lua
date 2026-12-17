@@ -253,10 +253,13 @@ return {
           capabilities = capabilities,
           flags = lsp_flags,
         })
-        vim.lsp.config("emmet_language_server", {
+        vim.lsp.config("emmet_ls", {
           capabilities = capabilities,
           flags = lsp_flags,
         })
+
+        vim.lsp.enable("emmet_ls")
+        vim.lsp.enable("html")
       end
 
       if settings.languages.markdown or settings.languages.quarto then

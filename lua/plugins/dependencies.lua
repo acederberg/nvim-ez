@@ -31,8 +31,8 @@ return {
       require("mason-tool-installer").setup({
         ensure_installed = {
           "ansible-language-server",
-          "ansiblels",
           "ansible-lint",
+          "ansiblels",
           "black",
           "clangd",
           "isort",
@@ -43,6 +43,7 @@ return {
           "lua_ls",
           "mypy",
           "prettier",
+          "pyright",
           "ruff",
           "shfmt",
           "stylua",
